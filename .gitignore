@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Both scripts rebuild these identically from the seed, and binary diffs are useless.
+loan_portfolio.xlsx
+stress_test_results.xlsx
